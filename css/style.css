@@ -1,0 +1,1215 @@
+/***************** coming_soon *****************/
+
+/* 第1弾 */
+/* 期間前はこちらをコメントアウト */
+.coming_soon_1 {
+    display: none;
+}
+/* 期間中はこちらをコメントアウト */
+/* .on_now_1 {
+    display: none;
+} */
+
+/* 第2弾 */
+/* 期間前はこちらをコメントアウト */
+.coming_soon_2 {
+    display: none;
+}
+/* 期間中はこちらをコメントアウト */
+/* .on_now_2 {
+    display: none;
+} */
+
+/***************** 基本設定・全体設定 *****************/
+html {
+    scroll-behavior: smooth;
+    -webkit-scroll-behavior: smooth; /* Safari */
+}
+body {
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    font-weight: 500;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    background-color: #0f0f33;
+    color: #ffffff;
+    font-size: 15px;
+}
+@media screen and (max-width: 360px) {
+    body {
+        font-size: 14px;
+    }
+}
+@media screen and (min-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+}
+
+
+/***************** 共通パーツ *****************/
+.wrap {
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    height: auto;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+.container_pad {
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+.container_full {
+    width: 100%;
+}
+
+/* フレックス */
+.flex {
+    display: flex;
+}
+
+/* フレックス+中央ぞろえ */
+.flex__center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ポジションレラティブ */
+.relative {
+    position: relative;
+}
+
+/* 太字 */
+.bold {
+    font-weight: 800;
+}
+
+/* センタリング */
+.center {
+    text-align: center;
+}
+
+/* max-width */
+.container, .button, .contents1__text, .period img, .contents2__text img, .contents2__attention, .apply__method, .entry__box, .contents2_2__text img, .points__outer, .contents1__attention {
+    max-width: 500px;
+}
+.goods__title, .box, .box__contact {
+    max-width: 550px;
+}
+@media screen and (min-width: 1025px) {
+    .container, .button, .contents1__text, .period img, .contents2__text img, .contents2__attention, .apply__method, .entry__box, .contents2_2__text img, .points__outer, .goods__title, .box, .box__contact {
+        max-width: 600px;
+    }
+    .box__contact {
+        max-width: 650px;
+    }
+}
+
+/* ボタン */
+.button {
+    width: 100%;
+    border-radius: 50px;
+    transition: 0.3s;
+    background-color: #ffffb0;
+    padding: 0 25px;
+    pointer-events: auto;
+    cursor: pointer;
+    -webkit-transition: 0.3s; /* Safari */
+}
+.button img {
+    margin: 0 auto;
+}
+.button:hover {
+    box-shadow: 0 0 #fff;
+    transform: translateY(1px);
+    -webkit-transform: translateY(1px); /* Safari */
+}
+@media screen and (min-width: 1025px) {
+    .button {
+        max-width: 500px;
+        margin: 0 auto;
+      }
+}
+
+/* 背景色 */
+.bg_color__navy {
+    background-color: #0f0f33;
+}
+.bg_color__purple {
+    background-color: #6c60b2;
+}
+.bg_color__yellow {
+    background-color: #ffffb0;
+}
+.bg_color__blue {
+    background-color: #008cd7;
+}
+.bg_color__blue2 {
+    background-color: #1f2851;
+}
+
+.wave {
+    width: 100%;
+}
+.wave svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/***************** 改行 *****************/
+    /* pc版のみ改行 */
+    @media screen and (max-width: 1024px) {
+        .pc_only {
+            display: none;
+        }
+    }
+    /* tab版のみ改行 */
+    @media screen and (min-width: 600px) and (max-width: 1024px) {
+        .tab_only {
+            display: none;
+        }
+    }
+    /* sp・tab版改行 */
+    @media screen and (min-width: 1025px) {
+        .sp_tab {
+            display: none;
+        }
+    }
+    /* sp版のみ改行 */
+    @media screen and (min-width: 375px) {
+        .sp_only {
+            display: none;
+        }
+    }
+
+/***************** KV *****************/
+.kv {
+    height: 100svh;
+    overflow: hidden;
+    position: relative;
+}
+.kv_bg {
+    background-image: url('../images/bg/bg_night.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    height: 150svh;
+    position: relative;
+    top: -50svh;
+}
+.kv_bg img {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.star_gif {
+    top: 0;
+    left: 0;
+}
+.city_gif {
+    bottom: 0;
+    left: 0;
+}
+.kv_bg.moveToTop {
+    animation: moveToTop 2s forwards;
+}
+@keyframes moveToTop {
+    to {
+        top: 0;
+    }
+}
+.city_gif.fadeOut {
+    animation: fadeOut 0.5s ease-in-out forwards;
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+.kv__inner {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.kv__title {
+    max-width: 90%;
+    height: 25svh;
+    margin: 10svh auto 2svh;
+}
+.kv__text {
+    height: 35svh;
+    padding: 20px 0;
+    line-height: 2;
+    letter-spacing: 0.13em;
+}
+.kv__text p:first-child {
+    margin-bottom: 2svh;
+}
+.kv__text p:last-child {
+    margin-bottom: 4svh;
+}
+.kv__img {
+    max-width: 90%;
+    height: 13svh;
+    margin-bottom: 2svh;
+}
+/* メニュー */
+.kv__title {
+    max-width: 90%;
+    height: 25svh;
+    margin: 10svh auto 2svh;
+}
+.menu_outer {
+    width: 100%;
+    position: relative;
+    bottom: 0;
+}
+.menu {
+    height: 13svh;
+    background: linear-gradient(to bottom, #153e72, #156c8a);
+    padding: 10px 0;
+}
+.menu__box {
+    width: 100%;
+    height: 100%;
+    max-width: 120px;
+    margin: 0 7px
+}
+@media screen and (min-width: 1025px) {
+    .kv {
+        height: 950px;
+        min-height: auto;
+    }
+    .kv_bg {
+        background-image: url('../images/bg/bg_night_pc.webp');
+        height: 1500px;
+        top: -550px;
+    }
+    .kv__title {
+        width: auto;
+        max-width: auto;
+        height: 220px;
+        margin: 70px auto 40px;
+    }
+    .kv__text {
+        width: auto;
+        max-width: auto;
+        height: 310px;
+        font-size: 1.4em;
+    }
+    .kv__text p:first-child {
+        margin-bottom: 20px;
+    }
+    .kv__text p:last-child {
+        margin-bottom: 60px;
+    }
+    .kv__img {
+        width: auto;
+        max-width: auto;
+        height: 140px;
+        margin-bottom: 20px;
+    }
+    /* メニュー */
+    .menu {
+        height: 150px;
+        background: linear-gradient(to bottom, #153e72, #156c8a);
+        padding: 10px 0;
+    }
+    .menu__box {
+        max-width: 200px;
+        margin: 0 15px
+    }
+}
+
+/* スマホを横にした時のメディアクエリ */
+@media screen and (max-width: 1024px) and (orientation: landscape) {
+    .kv {
+        height: 840px;
+        min-height: auto;
+    }
+    .kv_bg {
+        background-image: url('../images/bg/bg_night_pc.webp');
+        height: 1200px;
+        top: -360px;
+    }
+    .kv__title {
+        width: auto;
+        max-width: auto;
+        height: 180px;
+        margin: 70px auto 20px; 
+    }
+    .kv__text {
+        width: auto;
+        max-width: auto;
+        height: 300px;
+        font-size: 1.2em;
+    }
+    .kv__text p:first-child {
+        margin-bottom: 20px;
+    }
+    .kv__img {
+        width: auto;
+        max-width: auto;
+        height: 110px;
+        margin-bottom: 20px;
+    }
+    /* メニュー */
+    .menu {
+        height: 140px;
+        padding: 10px 0;
+    }
+    .menu__box {
+        max-width: 180px;
+        margin: 0 15px
+    }
+}
+
+/***************** ギャラリー *****************/
+.gallery {
+    background-image: url('../images/bg/bg_star_gallery.svg');
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+    padding-top: 40px;
+    height: 100%;
+}
+.gallery__box {
+    width: 100%;
+    position: relative;
+    z-index: 3;
+}
+/* 画像1行目 */
+.gallery_1 {
+    justify-content: end;
+    padding-right: 12%;
+    padding-bottom: 20px;
+}
+.gallery_1 img {
+    width: 50%;
+    max-width: 280px;
+    height: auto;
+}
+/* 画像2行目 */
+.gallery_2 {
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.gallery_2 img:first-child {
+    width: 55%;
+    max-width: 400px;
+    height: 55%;
+}
+.gallery_2 img:last-child {
+    width: 40%;
+    max-width: 350px;
+    height: 40%;
+    margin-top: 40px;
+}
+/* 画像3行目 */
+.gallery_3 {
+    justify-content: space-between;
+    align-items: end;
+    margin-top: -50px;
+    padding-left: 7%;
+    padding-right: 5%;
+}
+.gallery_3 img:first-child {
+    width: 43%;
+    max-width: 350px;
+    height: 43%;
+}
+.gallery_3 img:last-child {
+    width: 45%;
+    max-width: 350px;
+    height: 45%;    
+}
+.gallery_sp_tab {
+    padding-bottom: 100px;
+    padding-bottom: 30px;
+    margin-bottom: 50px;
+}
+.grid_gallery {
+    display: none;
+}
+
+@media screen and (min-width: 1025px) {
+    .gallery {
+        background-image: url('../images/bg/bg_star_gallery_pc.svg');
+        background-size: contain;
+        background-position: top center;
+        background-repeat: no-repeat;
+    }
+    .gallery_sp_tab {
+        display: none;
+    }
+    .grid_gallery {
+        position: relative;
+        z-index: 3;
+        width: 70%;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding-top: 60px;
+        padding-bottom: 100px;
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 40px;
+        grid-row-gap: 0px;
+    }
+    .grid_gallery img {
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    .grid_gallery :nth-child(1) { grid-area: 1 / 1 / 2 / 3; }
+    .grid_gallery :nth-child(2) { grid-area: 1 / 3 / 2 / 5; }
+    .grid_gallery :nth-child(3) { grid-area: 1 / 5 / 2 / 7; }
+    .grid_gallery :nth-child(4) { grid-area: 2 / 2 / 3 / 4; }
+    .grid_gallery :nth-child(5) { grid-area: 2 / 4 / 3 / 6; }
+
+    .grid_gallery :nth-child(1) img {
+        width: 90%;
+        align-self: center;
+    }
+    .grid_gallery :nth-child(2) img {
+        align-self: flex-start;
+    }
+    .grid_gallery :nth-child(3) img {
+        padding-top: 40px;
+        width: 80%;
+        align-self: flex-end;
+    }
+    .grid_gallery :nth-child(4) img {
+        width: 80%;
+        align-self: flex-start;
+    }
+    .grid_gallery :nth-child(5) img {
+        width: 80%;
+        align-self: center;
+    }
+}
+
+/***************** キャンペーン1　概要 *****************/
+.contents1 {
+    background: #1f2851;
+    padding-top: 5px;
+    margin-top: -1px;
+}
+.h2__contents {
+    max-width: 230px;
+    margin: 10px auto 30px;
+}
+.contents1__text {
+    width: 100%;
+    height: auto;
+    margin: 0 auto 30px;
+}
+.period {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 10px;
+}
+.period img {
+    width: 100%;
+    margin: 0 auto;
+}
+.period_1 {
+    margin-bottom: 40px;
+}
+.contents1__items{
+    width: 100vw;
+    overflow: hidden;
+}
+.item_a {
+    padding-right: 10px;
+    margin-left: -20%;
+    margin-bottom: 25px;
+}
+.item_b {
+    margin-right: -15%;
+    margin-left: -5%;
+}
+.item_c {
+    margin-left: -39%;
+}
+.item_d {
+    margin-right: -9%;
+    margin-left: -12%;
+}
+.contents1__attention {
+    width: 100%;
+    padding: 0 15px;
+    margin: 20px auto 40px;
+    font-size: 87%;
+}
+@media screen and (min-width: 600px) {
+    .h2__contents {
+        max-width: 270px;
+        margin: 0 auto 30px;
+    }
+    .period {
+        padding: 40px 0;
+    }
+    .item_a, .item_b, .item_c, .item_d {
+        margin: 0 auto;
+        max-width: 500px;
+    }
+    .item_a, .item_c {
+        margin-bottom: 30px;
+    }
+}
+@media screen and (min-width: 1025px) {
+    .contents1 {
+        background-image: url('../images/bg/bg_cloud_1.webp');
+        background-size: 100%;
+        background-position: top center;
+        background-repeat: repeat;
+        padding-top: 0;
+    }
+    .h2__contents {
+        max-width: 300px;
+        margin: 0 auto 30px;
+    }
+    .contents1__text {
+        max-width: 500px;
+        margin: 0 auto 30px;
+    }
+    .period {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 30px 30px;
+        border-radius: 25px;
+    }
+    .period img {
+        width: 80%;
+        margin: 0 auto;
+    }
+    .contents1__items {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        width: 100%;
+        max-width: 1000px;
+        margin: 30px auto 0;
+    }
+    .contents1__items img {
+        width: 95%;
+        max-width: 500px;
+    }
+    .contents1__attention {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 0 70px 20px;
+    }
+    .period_1 {
+        padding: 40px 30px;
+        margin-bottom: 40px;
+    }
+    .item_c {
+        margin-bottom: 10px;
+    }
+}
+/***************** キャンペーン1　対象商品 *****************/
+.contents1_goods {
+    background: #1f2851;
+    padding-bottom: 40px;
+}
+.goods__title {
+    width: 95%;
+    margin-bottom: 20px;
+}
+.goods_container {
+    width: 80%;
+    max-width: 450px;
+    margin: 0 auto;
+}
+.goods__text {
+    margin-bottom: 20px;
+}
+ .goods__attention {
+    margin: 30px 0;
+ }
+ .period__contents {
+    margin: 0 auto;
+ }
+
+ /* ボタン */
+ .button__blue {
+    width: 80%;
+    margin: 0 auto;
+    border: 1px solid #008cd7;
+    box-shadow: 4px 12px 0px -4px #008cd7;
+  }
+  .button__blue img {
+    margin: 20px 20px;
+}
+
+@media screen and (min-width: 1025px) {
+    .contents1_goods {
+        background: none;
+        padding-bottom: 50px;
+    }
+    .goods__title {
+        max-width: 500px;
+        margin: 0 auto 40px;
+        padding-top: 40px;
+    }
+    .goods_container {
+        max-width: 600px;
+    }
+    .goods__text {
+        margin: 0 auto 40px;
+    }
+    .goods__attention {
+        margin: 50px auto 50px;
+    }
+    .period__contents {
+        border-radius: 7px;
+     }
+     .button__blue {
+        width: 85%;
+      }
+    .button__blue img {
+        margin: 30px 30px;
+    }
+}
+
+/***************** キャンペーン2　第1弾 *****************/
+.box {
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    border-radius: 30px;
+}
+.box__purple {
+    background: #e5e5fb;
+    border: solid 2px #6c60b2;
+    color: #6c60b2;
+}
+.contents2__title {
+    position: relative;
+    z-index: 3;
+    width: 30%;
+    margin: -15px auto 0;
+}
+.contents2__text {
+    padding-bottom: 15px;
+}
+.contents2__text p {
+    font-size: 1.4em;
+    text-align: center;
+    margin: 30px 0;
+}
+.contents2__text img {
+    width: 85%;
+    margin: 0 auto;
+}
+.contents2__attention {
+    font-size: 0.9em;
+    width: 85%;
+    margin: 0 auto 20px;
+}
+@media screen and (min-width: 1025px) {
+    .contents2 {
+        background-image: url('../images/bg/bg_cloud_2.webp');
+        background-size: 2200px;
+        background-position: top center;
+        background-repeat: repeat;
+    }
+    .box {
+        max-width: 800px;
+        margin-bottom: 50px;
+        padding-bottom: 10px;
+    }
+    .contents2__title {
+        position: relative;
+        z-index: 3;
+        width: 20%;
+        margin: -15px auto 0;
+    }
+    .contents2__text {
+        padding-bottom: 0;
+    }
+    .contents2__attention {
+        font-size: 0.9em;
+        text-align: center;
+        width: 85%;
+        margin: 0 auto 20px;
+    }
+}
+
+/* 応募方法 */
+.apply__method__title {
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 1.2em;
+    letter-spacing: 0.1em;
+    color: #ffffff;
+    padding: 3px 20px;
+    display: inline-block;
+    margin: 20px 0;
+    position: relative;
+    z-index: 3;
+}
+@media screen and (min-width: 1025px) {
+    .apply__method__title {
+        border-radius: 7px;
+        margin: 20px 0 -18px;
+    }
+}
+
+/* 応募方法テーブル */
+.apply__method {
+    width: 90%;
+    margin: 0 auto;
+    font-size: 0.95em;
+    line-height: 1.3;
+    letter-spacing: -0.04em;
+}
+.apply__method tr td {
+    vertical-align: top;
+    padding-bottom: 15px;
+}
+.apply__method tr td:first-child {
+    width: 17%;
+    padding-right: 4%;
+}
+.notice {
+    margin-top: 35px;
+    margin-bottom: 5px;
+}
+@media screen and (min-width: 1025px) {
+    .apply__method tr td {
+        font-size: 1.2em;
+        padding-bottom: 40px;
+    }
+    .apply__method tr td:first-child {
+        width: 20%;
+    }
+    .apply__method {
+        background-color: #ffffff;
+        border-radius: 8px;
+    }
+    .padding_top {
+        padding-top: 50px;
+    }
+    .padding_left {
+        padding-left: 50px;
+    }
+    .padding_right {
+        padding-right: 40px;
+    }
+    .padding_bottom {
+        padding-bottom: 50px !important;
+    }
+    .notice {
+        margin-top: 40px;
+        margin-bottom: 10px;
+        line-height: 1.6;
+    }
+}
+
+/* 応募要項 */
+.entry__box {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+.entry__box p:first-child {
+    text-align: center;
+    background-color: #4d4d4d;
+    color: #ffffff;
+    border: solid 1px #4d4d4d;
+    border-radius: 5px 5px 0 0;
+    padding: 3px 0;
+    font-size: 1.2em;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+}
+.entry__box p:last-child {
+    background: #ffffff;
+    color: #4d4d4d;
+    border-left: solid 1px #4d4d4d;
+    border-right: solid 1px #4d4d4d;
+    border-bottom: solid 1px #4d4d4d;
+    border-radius: 0 0 5px 5px;
+    padding: 8px 10px;
+    font-size: 0.6em;
+    font-weight: 300;
+    line-height: 1.1;
+    height: 60px;
+    overflow: auto;
+    scrollbar-width: thick;
+    padding-right: 12px; /* Add padding to create space for scrollbar */
+}
+.entry__box p:last-child::-webkit-scrollbar {
+    width: 14px;
+}
+.entry__box p:last-child::-webkit-scrollbar-thumb {
+    background-color: #b1b1b1;
+    border-radius: 3px;
+    border: 2px solid #ffffff;
+}
+.entry__box p:last-child::-webkit-scrollbar-track {
+    margin-bottom: 5px;
+}
+@media screen and (min-width: 1025px) {
+    .contents2_2 {
+        background-repeat: no-repeat;
+    }
+    .entry__box p:first-child {
+        border-radius: 10px 10px 0 0;
+        padding: 8px 0;
+        font-size: 1.25em;
+        font-weight: 500;
+        letter-spacing: 0.15em;
+    }
+    .entry__box p:last-child {
+        border-radius: 0 0 10px 10px;
+        padding: 15px 18px;
+        font-size: 0.9em;
+        font-weight: 300;
+        line-height: 1.5;
+        height: 130px;
+        letter-spacing: -0.02em;
+    }
+}
+
+/* ボタン */
+.button__purple {
+    width: 85%;
+    margin: 0 auto;
+    border: 1px solid #6c60b2;
+    box-shadow: 4px 12px 0px -4px #6c60b2;
+    margin-bottom: 50px;
+}
+.button__purple img {
+    margin: 10px 40px;
+}
+@media screen and (min-width: 1025px) {
+    .button__purple {
+        width: 50%;
+    }
+    .button__purple img {
+        width: 60%;
+        margin: 15px 0 10px;
+    }
+}
+
+.coming_soon_1, .coming_soon_2 {
+    height: 30vh;
+    padding: 0 50px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/***************** キャンペーン2　第2弾 *****************/
+.box__bulue {
+    margin-top: 20px;
+    background: #e5f3fb;
+    border: solid 2px #008cd7;
+    color: #008cd7;
+}
+.contents2_2__text {
+    padding-bottom: 15px;
+}
+.contents2_2__text p {
+    font-size: 1.4em;
+    text-align: center;
+    margin: 30px 0 0;
+}
+.contents2_2__text img {
+    width: 95%;
+    margin: 0 auto 15px;
+}
+.underline {
+    border-bottom: solid 1px #008cd7;
+}
+@media screen and (min-width: 1025px) {
+    .contents2_2__text img {
+        width: 50%;
+    }
+    .apply__method_2 tr td {
+        vertical-align: middle;
+        font-size: 1.2em;
+        padding-bottom: 30px;
+    }
+    .vertical_align {
+        vertical-align: top!important;
+    }
+    .box__bulue {
+        margin-bottom: 80px;
+    }
+}
+/* ボタン */
+.button__blue2 {
+    width: 85%;
+    margin: 0 auto;
+    border: 1px solid #008cd7;
+    box-shadow: 4px 12px 0px -4px #008cd7;
+    margin-bottom: 30px;
+}
+.button__blue2 img {
+    margin: 10px 20px;
+}
+@media screen and (min-width: 1025px) {
+    .button__blue2 {
+        width: 50%;
+        margin-bottom: 40px;
+        margin-top: 40px;
+    }
+    .button__blue2 img {
+        width: 80%;
+        margin: 15px 0 10px;
+    }
+}
+
+/* QUOカードPayの注意書き */
+.points__outer {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+    font-size: 0.8em;
+}
+.points {
+    display: flex;
+}
+.points::before {
+    content: "・";
+    position: relative;
+    margin: 0 -4px;
+}
+@media screen and (min-width: 1025px) {
+    .points__outer {
+        margin-bottom: 40px;
+        font-size: 0.9em;
+        line-height: 1.7;
+        letter-spacing: -0.02em;
+    }
+    .points__outer p:first-child {
+        margin-bottom: 7px;
+    }
+}
+
+/***************** 診断コンテンツ *****************/
+.test {
+    background-image: url('../images/bg/bg_star_side.svg'), url('../images/bg/bg_star_top.svg'), url('../images/bg/bg_night.jpg');
+    background-size: cover, contain, cover;
+    background-position: top center, top center, top center;
+    background-repeat: no-repeat, no-repeat, repeat;
+    position: relative;
+}
+.slider__outer {
+    padding-top: 40px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+.h2__test {
+    width: 70%;
+    max-width: 300px;
+    margin: 0 auto;
+}
+.test__button__outer {
+    position: relative;
+    z-index: 5;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0); /* Safari */
+}
+.test__button__outer img {
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+.test__button {
+    width: 80%;
+    margin: 0 auto;
+}
+.test__button img {
+    width: 80%;
+}
+@media screen and (max-width: 1024px) {
+    .wave_test_pc {
+        display: none;
+    }
+}
+@media screen and (min-width: 1025px) {
+    .slider__outer {
+        padding-top: 0;
+        padding-bottom: 30px;
+    }
+    .wave_test_sp {
+        display: none;
+    }
+    .test {
+        background-image: url('../images/bg/bg_star_circle.svg'), url('../images/bg/bg_night.jpg');
+        background-size: 2000px, cover;
+        background-position: center, top center;
+        background-repeat: no-repeat, repeat;
+    }
+}
+
+/***************** お問い合わせ *****************/
+.contact {
+    background: #1e2850;
+    position: relative;
+    z-index: 1;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    font-size: 0.85rem;
+}
+.box__contact {
+    width: 90%;
+    margin: 0 auto;
+    line-height: 1.6;
+    letter-spacing: 0.03em;
+}
+.contact__container {
+    width: 100%;
+    border: solid 1px #ffffff;
+    color: #ffffff;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    padding: 40px 20px 20px;
+}
+.contact__title {
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+.contact__number {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.number {
+    font-size: 2em;
+    font-weight: 800;
+}
+.contact__container p {
+    text-align: center;
+}
+.contact_hp {
+    margin-bottom: 10px;
+}
+.link {
+    color: #ffffb0;
+    font-size: 1.2em;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.sns {
+    width: 100%;
+    background: #ffffff;
+    color: #000b2d;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    padding:20px 30px;
+    font-size: 1.2em;
+}
+.sns_inner {
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 350px;
+}
+.sns a {
+    width: 13%;
+    max-width: 45px;
+}
+
+@media screen and (min-width: 600px) {
+    .contact__container {
+        font-size: 1.2em;
+    }
+    .sns {
+        font-size: 1.5em;
+    }
+}
+@media screen and (min-width: 1025px) {
+    .contact {
+        background: #0f0f33;
+    }
+    .contact__container {
+        background: #1e2850;
+    }
+    .contact__title {
+        width: 70%;
+    }
+    .contact__number {
+        width: 85%;
+        margin: 0 auto 20px;
+    }
+    .contact_hp {
+        width: 85%;
+        margin: 0 auto 10px;
+    }
+    .sns {
+        font-size: 1.5em;
+        font-weight: 600;
+    }
+    .sns_inner {
+        max-width: 400px;
+    }
+}
+
+/* ボタン */
+.contact__button {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    padding: 15px 50px;
+    margin-top: 40px;
+    display: block;
+}
+
+
+/***************** フッター *****************/
+.footer {
+    background: #666666;
+    color: #ffffff;
+    font-size: 0.8em;
+    padding: 20px 0;
+}
+.footer__nav {
+    width: 75%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.footer__nav ul {
+    justify-content: space-between;
+    align-items: center;
+}
+.footer__nav ul li {
+    list-style-type: none;
+}
+.copyright {
+    font-size: 0.8em;
+    text-align: center;
+    margin-top: 10px;
+}
+@media screen and (min-width: 1025px) {
+    .footer {
+        font-size: 1em;
+        padding: 40px 0;
+    }
+    .footer__nav {
+        max-width: 450px;
+    }
+    .copyright {
+        font-size: 1em;
+    }
+}

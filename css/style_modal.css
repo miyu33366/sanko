@@ -1,0 +1,412 @@
+/* モーダルの背景 */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    overflow: hidden; /* オーバーレイの下のスクロールを停止 */
+    background-image: url('../images/bg/bg_night.jpg');
+    background-size: cover;
+    background-position: center;
+}
+@media screen and (min-width: 1025px) {
+    .modal-overlay {
+        background-image: url('../images/bg/bg_night_pc.webp');
+    }
+}
+
+/* モーダルのコンテンツ */
+.modal-content {
+    background: #fff;
+    border-radius: 10px;
+    width: 95%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border: 2px solid #b19552;
+    position: relative;
+    margin: 5% auto;
+    max-height: 96%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.modal_inner {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    overflow-y: auto;
+    flex: 1;
+}
+.modal_inner::-webkit-scrollbar {
+    width: 8px;
+}
+.modal_inner::-webkit-scrollbar-track {
+    background: #fff;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+.modal_inner::-webkit-scrollbar-thumb {
+    background-color: #b19552;
+    border-radius: 10px;
+    border: 2px solid #fff;
+}
+.modal_inner::-webkit-scrollbar-button {
+    display: none;
+}
+
+/* モーダルを閉じるボタン */
+.close_modal {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+
+/***************** 診断結果モーダル（modal 1~8） *****************/
+/* シーン番号 */
+.scene_number {
+    width: 25%;
+    margin: -1px auto 20px;
+}
+/* タイトル */
+.scene_title {
+    height: 100px;
+    margin: 0 auto 20px;
+}
+.scene_title img {
+    object-fit: contain;
+}
+/* 画像 */
+.scene_img {
+    width: 80%;
+    margin: 0 auto 30px;
+}
+/* テキスト */
+.scene_text {
+    width: 85%;
+    margin: 0 auto 40px;
+}
+.scene_text6 {
+    padding: 0 25px;
+}
+.scene_text1 {
+    padding: 0 15px;
+}
+/* box */
+.bottom_box {
+    background: #b19552;
+    border-radius: 10px;
+    padding: 20px;
+    padding-bottom: 30px;
+    margin: 20px auto;
+    width: 85%;
+}
+.bottom_box > *:last-child {
+    margin: 0 auto;
+}
+.bottom_box_inner {
+    margin: 0 auto 30px;
+} 
+.box_img {
+    width: auto;
+    height: 100px;
+    margin: 15px auto;
+}
+.box_img img {
+    object-fit: contain;
+}
+.box_text {
+    width: 100%;
+    margin: 0 auto;
+}
+.box_text p:first-child {
+    font-size: 1.2rem;
+    line-height: 1.3;
+    text-decoration: underline;
+}
+.box_text p:last-child {
+    margin-top: 10px;
+}
+@media screen and (min-width: 600px) {
+    .modal-content {
+        margin: 5% auto;
+        border-radius: 20px;
+        max-width: 600px;
+    }
+    .close_modal {
+        width: 50px;
+        height: 50px;
+        top: 10px;
+        right: 10px;
+    }
+    .scene_number {
+        width: 20%;
+        margin: -1px auto 20px;
+    }
+    .scene_title {
+        width: auto;
+        height: 100px;
+        padding: 0 30px;
+        margin: 0 auto 30px;
+    }
+    .scene_img {
+        width: 50%;
+    }
+    .scene_text {
+        width: 60%;
+        margin: 0 auto 40px;
+    }
+    .scene_text6 {
+        padding: 0 20px;
+    }
+    .scene_text1 {
+        padding: 0 5px;
+    }
+    /* box */
+    .bottom_box {
+        padding: 30px;
+        padding-bottom: 40px;
+        width: 80%;
+    }
+    .box_title {
+        width: 90%;
+        margin: 10px auto;
+    }
+    .box_img {
+        height: 120px;
+        margin: 20px auto;
+    }
+    .box_text {
+        width: 85%;
+    }
+    .box_text p:first-child {
+        line-height: 1.4;
+        letter-spacing: 1px;
+    }
+}
+@media screen and (min-width: 1025px) {
+    .modal-content {
+        position: relative;
+        margin: 2% auto;
+        border-radius: 30px;
+        max-width: 1000px;
+        margin: 5% auto;
+        max-height: 85vh;
+    }
+    .close_modal {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+    .scene_number {
+        position: relative;
+        width: auto;
+        height: 100px;
+        margin: 0;
+        margin-top: -100px;
+        top: 160px;
+        left: 60px;
+    }
+    .scene_title {
+        width: auto;
+        height: 100px;
+        margin: 60px auto 20px;
+    }
+    .scene_contents_pc {
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        padding: 30px 60px;
+    }
+    .scene_img {
+        width: 46%;
+        margin: 0;
+        margin-bottom: 20px;
+    }
+    .scene_text1, .scene_text6 {
+        padding: 0;
+    }
+    .scene_text {
+        width: 50%;
+        margin: 0;
+        padding-left: 4%;
+    }
+    .scene_text2, .scene_text3, .scene_text4, .scene_text7 {
+        padding-right: 5%;
+    }
+    .scene_text4, .scene_text7, .scene_text8 {
+        padding-right: 3%;
+    }
+    /* box */
+    .bottom_box {
+        border-radius: 0;
+        padding: 30px 120px 50px;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .box_title {
+        width: 50%;
+    }
+    .bottom_box_inner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    } 
+    .box_img {
+        height: 140px;
+        margin: 15px 20px 0 0;
+    }
+    .box_text {
+        width: auto;
+        margin: 0;
+    }
+    .box_text p:first-child {
+        text-align: left;
+        font-size: 1.4rem;
+        font-weight: 600;
+    }
+    .box_text p:last-child {
+        margin-top: 20px;
+        width: 550px;
+    }
+}
+
+/***************** 診断コンテンツ（test） *****************/
+.test__container {
+    width: 85%;
+    height: auto;
+    margin: 0 auto;
+    padding: 20px 0;
+    font-size: 1.3rem;
+}
+/* タイトル[夜の過ごし方診断] */
+.test_title {
+    width: 85%;
+    margin: 20px auto 15px;
+}
+/* ターン数[1~5] */
+.turn {
+    width: 65%;
+    margin: 0 auto 40px;
+}
+/* 質問番号[Q1~Q5] */
+.question_number {
+    width: 20%;
+    margin: 0 auto;
+}
+/* 質問テキスト */
+.test_txt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    height: calc(2em + 20px);
+    color: #b19552;
+    font-size: 95%;
+    line-height: 1.4;
+    margin: 10px auto;
+}
+/* 解答選択肢コンテナ */
+.question__container {
+    margin-bottom: 40px;
+}
+/* 解答選択肢 */
+.question {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    border-radius: 6px;
+    border: solid 1px #008cd7;
+    box-shadow: 3px 4px 0px 0px #008cd7;
+    pointer-events: auto;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.question img {
+    margin: 0 auto;
+}
+.question:hover {
+    box-shadow: 0 0 #fff;
+    transform: translateY(1px);
+}
+/* 解答最終結果 */
+.question_result {
+    position: relative;
+    width: 100%;
+    color: #008cd7;
+    font-size: 1.1rem;
+    margin: 20px 0;
+    padding: 30px 20px;
+    border-radius: 6px;
+    border: solid 1px #008cd7;
+    box-shadow: 3px 4px 0px 0px #008cd7;
+    pointer-events: auto;
+    cursor: pointer;
+    transition: 0.3s;
+    
+}
+.question_result::after {
+    content: url('../images/test/test_button_arrow.svg');
+    display: inline-block;
+    position: absolute;
+    bottom: 25px;
+    right: 18px;
+    width: 10px;
+    height: auto;
+}
+.question_result:hover {
+    box-shadow: 0 0 #fff;
+    transform: translateY(1px);
+}
+
+@media screen and (min-width: 1025px) {
+    .test_title {
+        width: 50%;
+        margin: 30px auto 20px;
+    }
+    .turn {
+        width: 35%;
+        margin: 0 auto;
+    }
+    .question_number_pc {
+        position: relative;
+    }
+    .question_number {
+        position: absolute;
+        width: 10%;
+        top: -10px;
+        left: 100px;
+    }
+    .test_txt {
+        width: 100%;
+        font-size: 120%;
+        margin: 50px auto;
+    }
+    .question__container {
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    .question {
+        width: 50%;
+        padding: 20px 20px;
+        margin-bottom: 30px;
+        box-shadow: 5px 6px 0px 0px #008cd7;
+    }
+    .question_result{
+        width: 50%;
+        padding: 30px 20px;
+        margin: 0 auto 30px;
+        box-shadow: 5px 6px 0px 0px #008cd7;
+    }
+}
